@@ -1,7 +1,7 @@
 <h1 align="center"><img src="assets/banner.svg" alt="Waguri CRM" width="100%"></h1>
 
 <p align="center"><strong>Cada negociação com uma próxima ação.</strong></p>
-<p align="center"><a href="https://mariathdev.github.io/WaguriCRM/">Abrir demonstração</a> · <a href="#experimente">Experimente</a> · <a href="#como-funciona">Como funciona</a></p>
+<p align="center"><a href="https://mariathdev.github.io/WaguriCRM/">Abrir demonstração</a> · <a href="#experimente">Experimente</a> · <a href="#como-funciona">Como funciona</a> · <a href="#execução-local">Execução local</a></p>
 
 [![Funil de vendas do Waguri CRM](assets/inicio.png)](https://mariathdev.github.io/WaguriCRM/)
 
@@ -23,6 +23,8 @@ Os cartões e a agenda usam a mesma lista de oportunidades. Ao mudar de etapa, o
 
 Esta é uma edição independente de portfólio com dados fictícios. As alterações ficam na memória da aba e desaparecem ao recarregar. Use apenas dados de exemplo.
 
+## Execução local
+
 Para rodar localmente, baixe o repositório e abra `index.html` no navegador. A interface usa HTML, CSS e JavaScript, sem instalação de dependências. A lógica está em [app.js](app.js).
 
-<p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
+<p align="center"><a href="https://waguri.dev/"><img src="assets/waguri-mark.svg" alt="" width="17" height="19"></a> &nbsp;<sub>Desenvolvido por <a href="https://waguri.dev/">Waguri.dev</a></sub></p>
